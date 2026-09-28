@@ -1,1 +1,25 @@
-Welcome to the S-Bike-Training-Hub wiki!
+![Riding to the Rose Bowl: the S-Bike Training Hub riding journal](images/home-hero.png)
+
+A week-by-week record of training with **[S-Bike Training Hub](https://github.com/JHarp199345/S-Bike-Training-Hub)**, written by the rider it was built for. Each week covers how the rides went, how the software got used, what we measured, and whether anything is actually getting better.
+
+![16 weeks to the Rose Bowl 5K](images/home-countdown.png)
+
+## The weeks
+
+| Week | Dates | The story |
+|:---:|---|---|
+| **[1](Week-1)** | Sep 21–27, 2026 | **From zero:** 8½ hours, 14 sessions, no rest day, and a body that said so. |
+
+## Where we're headed
+
+- 🏃 **Rose Bowl 5K**, Jan 17, 2027. **Surf City 5K**, Feb 7, as the second shot. Then triathlon.
+- 🚴 **The bike** is a Merach S29, running through the hub: offline 3D routes, virtual hills and gears, auto-shifting, ERG workouts, and a phone on the handlebars.
+- 📚 **The plan** is Joe Friel's base training. Lots of easy riding in zones 1–2 builds the engine before anything hard.
+
+## What gets tracked
+
+| | |
+|---|---|
+| ⚡ **Every ride, from the watts** | Time in each power zone, normalized power, training load, calories from real work, personal bests (5 s / 1 / 5 / 20 min), and fitness, fatigue and form. |
+| ⌚ **The watch** (COROS Pace 4) | Heart rate, plus the runs, swims, gym and sleep. |
+| 🧭 **Every morning** (from week 2) | A 6-minute diagnostic at the same watts every day. Heart rate, legs and breathing are scored, and the verdict is go, easy or rest. |
