@@ -16,6 +16,11 @@ A week-by-week record of training with **[S-Bike Training Hub](https://github.co
 - 🚴 **The bike** is a Merach S29, running through the hub: offline 3D routes, virtual hills and gears, auto-shifting, ERG workouts, and a phone on the handlebars.
 - 📚 **The plan** is Joe Friel's base training. Lots of easy riding in zones 1–2 builds the engine before anything hard.
 
+## Training with the hub
+
+How I use the training load with an AI coach, the ideas behind it, and what I read:
+**[Training with your AI](Training-with-your-AI)** · **[Coaching philosophy](Coaching-philosophy)** · **[Reading list](Reading-list)**
+
 ## What gets tracked
 
 | | |
