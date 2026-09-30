@@ -2,11 +2,11 @@ The books behind the thinking in the hub. The ideas are described here in our ow
 
 | | Why it's on the list |
 |---|---|
-| 📘 **Joe Friel, *The Triathlete's Training Bible*** | Base training: lots of easy aerobic work before anything hard. The plan I'm following. |
-| 📗 **Michael Boyle** on progressions, regressions and periodization | Earn the next step, step back when you're not recovered. The hub's skill ladders work this way. |
-| 📙 **Kelly Starrett, *Becoming a Supple Leopard*** | Mobility and positions: moving well before loading heavy. |
-| 📙 **Kelly Starrett, *Ready to Run*** | Recovery and readiness for runners: the body has to be ready before the mileage. |
-| 📕 **Scott H. Mendelson, *Built from Broken*** | Controlled loading of joints and connective tissue as part of healing, not just rest. |
+| 📘 **Joe Friel, *The Triathlete's Training Bible*** (5th edition, 2024) | Base training: lots of easy aerobic work before anything hard. The plan I'm following. |
+| 📗 **Michael Boyle, *New Functional Training for Sports*** (2nd edition, 2016) | Progressions and regressions: earn the next step, step back when you're not recovered. The hub's skill ladders work this way. |
+| 📙 **Kelly Starrett with Glen Cordoza, *Becoming a Supple Leopard*** | Mobility and positions: moving well before loading heavy. |
+| 📙 **Kelly Starrett with T.J. Murphy, *Ready to Run*** (2014) | Recovery and readiness for runners: the body has to be ready before the mileage. |
+| 📕 **Scott Hogan, *Built from Broken: A Science-Based Guide to Healing Painful Joints, Preventing Injuries, and Rebuilding Your Body*** | Joints, tendons and connective tissue adapt to stress: controlled loading as part of healing, not just rest. |
 
 ## My research notebook
 
