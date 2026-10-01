@@ -4,6 +4,12 @@ A week-by-week record of training with **[S-Bike Training Hub](https://github.co
 
 ![16 weeks to the Rose Bowl 5K](images/home-countdown.png)
 
+## Latest update
+
+**[From Bike Bridge to Training Companion](From-Bike-Bridge-to-Training-Companion)** · October 1, 2026
+
+How the bridge became a training companion: planning with load, recording how the work felt, and learning from recovery. Includes the latest swim and strength sessions, the fin adjustment, and what it feels like to train through the Hub.
+
 ## The weeks
 
 | Week | Dates | The story |

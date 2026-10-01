@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Week 1: From zero](Week-1)
+- [From Bike Bridge to Training Companion](From-Bike-Bridge-to-Training-Companion)
 
 ### 🧭 Training with the hub
 
