@@ -2,7 +2,12 @@
 
 - [Home](Home)
 - [Week 1: From zero](Week-1)
+- [Week 2: Learning to Trust the Plan](Week-2)
 - [From Bike Bridge to Training Companion](From-Bike-Bridge-to-Training-Companion)
+
+### App development
+
+- [From the Outset to a Training Companion](From-the-Outset-to-a-Training-Companion)
 
 ### 🧭 Training with the hub
 

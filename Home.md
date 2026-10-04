@@ -4,17 +4,26 @@ A week-by-week record of training with **[S-Bike Training Hub](https://github.co
 
 ![16 weeks to the Rose Bowl 5K](images/home-countdown.png)
 
-## Latest update
+## Latest updates
+
+**[Week 2: Learning to Trust the Plan](Week-2)** · October 3, 2026
+
+The recorded swims, cycling and strength work—and the honest difficulty of trusting a lighter recovery workload when I feel capable of more.
+
+**[From the Outset to a Training Companion](From-the-Outset-to-a-Training-Companion)** · October 3, 2026
+
+An illustrated walk through the Hub’s first public release and MCP versions: what changed, why, and the latest fixes, test guides, artwork and update notices.
 
 **[From Bike Bridge to Training Companion](From-Bike-Bridge-to-Training-Companion)** · October 1, 2026
 
-How the bridge became a training companion: planning with load, recording how the work felt, and learning from recovery. Includes the latest swim and strength sessions, the fin adjustment, and what it feels like to train through the Hub.
+The earlier account of planning with load, recording how the work felt, and learning from recovery.
 
 ## The weeks
 
 | Week | Dates | The story |
 |:---:|---|---|
 | **[1](Week-1)** | Sep 21–27, 2026 | **From zero:** 8½ hours, 14 sessions, no rest day, and a body that said so. |
+| **[2](Week-2)** | Sep 28–Oct 4, 2026 · through Oct 3 | **Learning to trust the plan:** feeling capable of more, recording deviations, and reviewing the recovery workload. |
 
 ## Where we're headed
 
