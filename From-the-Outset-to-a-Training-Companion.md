@@ -12,6 +12,10 @@ That starting point grew into a broader question: how can swimming, cycling, run
 
 Over the following week, the Hub gained multisport load tracking, a body map, recovery estimates, daily check-ins, training programs, and a connection that lets an AI assistant work with the app. The work has been driven by using it, finding gaps, and improving the parts that were difficult to understand or operate.
 
+![The Hub program workflow](https://raw.githubusercontent.com/JHarp199345/S-Bike-Training-Hub/main/docs/program-workflow.png)
+
+*The program view brings the goal, supporting priorities and horizontal phase timeline together. Demonstration data.*
+
 ## A short walk through the versions
 
 These version numbers identify the **MCP assistant bundle**. The app itself has continued developing alongside them; they are useful milestones rather than a claim that every app change received its own numbered release.
@@ -30,6 +34,10 @@ These version numbers identify the **MCP assistant bundle**. The app itself has 
 | MCP 1.7, October 3 | Reliable effort reports and workout explanations | Report completed lifts, understand tests, and keep workout reasons current during check-ins. |
 
 *Dates above use Pacific time. Several releases were published close together while app and assistant integration were being brought into alignment.*
+
+![The full program calendar](https://raw.githubusercontent.com/JHarp199345/S-Bike-Training-Hub/main/docs/journey/program-calendar.jpg)
+
+*The wider calendar gives the phases a navigable place in time. This screenshot comes from a simulated athlete program; it is not my race calendar.*
 
 ## What the latest update fixes
 
