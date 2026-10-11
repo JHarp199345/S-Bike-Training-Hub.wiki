@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Week 1: From zero](Week-1)
 - [Week 2: Learning to Trust the Plan](Week-2)
+- [Week 3: More Volume, Then a Cold](Week-3)
 - [From Bike Bridge to Training Companion](From-Bike-Bridge-to-Training-Companion)
 
 ### App development

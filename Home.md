@@ -6,6 +6,10 @@ A week-by-week record of training with **[S-Bike Training Hub](https://github.co
 
 ## Latest updates
 
+**[Week 3: More Volume, Then a Cold](Week-3)** · October 11, 2026
+
+6 hours across 9 sessions, about 60% more than the week before, two runs back, a look at where the work actually lands on the body, and then a cold.
+
 **[Week 2: Learning to Trust the Plan](Week-2)** · October 3, 2026
 
 The recorded swims, cycling and strength work—and the honest difficulty of trusting a lighter recovery workload when I feel capable of more.
@@ -24,6 +28,7 @@ The earlier account of planning with load, recording how the work felt, and lear
 |:---:|---|---|
 | **[1](Week-1)** | Sep 21–27, 2026 | **From zero:** 8½ hours, 14 sessions, no rest day, and a body that said so. |
 | **[2](Week-2)** | Sep 28–Oct 4, 2026 · through Oct 3 | **Learning to trust the plan:** feeling capable of more, recording deviations, and reviewing the recovery workload. |
+| **[3](Week-3)** | Oct 5–11, 2026 | **More volume, then a cold:** 6 hours, two runs back, calves and feet carrying most of the load, and two days off sick. |
 
 ## Where we're headed
 
