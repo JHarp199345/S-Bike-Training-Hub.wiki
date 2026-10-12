@@ -5,6 +5,7 @@
 - [Week 2: Learning to Trust the Plan](Week-2)
 - [Week 3: More Volume, Then a Cold](Week-3)
 - [The Rose Bowl Program](The-Rose-Bowl-Program)
+- Lifting: [Type 1](Lifting-Type-1) · [Type 2](Lifting-Type-2) · [Type 3](Lifting-Type-3)
 - [From Bike Bridge to Training Companion](From-Bike-Bridge-to-Training-Companion)
 
 ### App development
