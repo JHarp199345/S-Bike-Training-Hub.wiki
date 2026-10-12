@@ -21,3 +21,5 @@
 ---
 
 [The code (S-Bike Training Hub)](https://github.com/JHarp199345/S-Bike-Training-Hub)
+
+[🚴 Join the community on Strava](https://www.strava.com/clubs/s-bike-training-hub)
