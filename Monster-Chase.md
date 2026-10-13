@@ -6,7 +6,7 @@ Monster Chase is a separate Ride World add-on for the free [S-Bike Training Hub]
 
 ## Release status
 
-The first donation release is being prepared. Its [itch.io page](https://jharp199345.itch.io/monster-chase) may be unavailable until publication. The Hub does not include the game files.
+Monster Chase 0.1.17 is available on [itch.io](https://jharp199345.itch.io/monster-chase) as a free download with optional support. No activation key is required. The Hub does not include the game files.
 
 ## How the chase works
 
@@ -19,7 +19,7 @@ Stop pedaling to pause the game. **Return to Ride menu** opens the Hub controls.
 ## Install and update
 
 1. Install or update the free Hub to 1.12.2 or later.
-2. Download the separate Monster Chase ZIP from itch.io when available.
+2. Download the separate Monster Chase ZIP from itch.io.
 3. Open **Ride → Add a module**, drop in the ZIP, and review its requested access.
 4. Approve installation. Choose Monster Chase in Ride World.
 
