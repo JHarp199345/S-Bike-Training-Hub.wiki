@@ -48,3 +48,7 @@ How I use the training load with an AI coach, the ideas behind it, and what I re
 | ⚡ **Every ride, from the watts** | Time in each power zone, normalized power, training load, calories from real work, personal bests (5 s / 1 / 5 / 20 min), and fitness, fatigue and form. |
 | ⌚ **The watch** (COROS Pace 4) | Heart rate, plus the runs, swims, gym and sleep. |
 | 🧭 **Every morning** (from week 2) | A 6-minute diagnostic at the same watts every day. Heart rate, legs and breathing are scored, and the verdict is go, easy or rest. |
+
+## Ride World games
+
+[Monster Chase](Monster-Chase): installation, chase controls, requested access and support. Game packs are separate downloads from the free Hub.
