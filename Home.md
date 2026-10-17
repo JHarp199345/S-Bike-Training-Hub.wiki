@@ -6,6 +6,10 @@ A week-by-week record of training with **[S-Bike Training Hub](https://github.co
 
 ## Latest updates
 
+**[Designing something fun](Designing-something-fun)** · October 17, 2026
+
+Six showroom cars, a descending funnel, and an early course builder. A work-in-progress look at a car racing experience for the Hub. Would you want these in your cycle simulator?
+
 **[Week 3: More Volume, Then a Cold](Week-3)** · October 11, 2026
 
 6 hours across 9 sessions, about 60% more than the week before, two runs back, a look at where the work actually lands on the body, and then a cold.
