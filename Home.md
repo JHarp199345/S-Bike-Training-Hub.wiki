@@ -6,6 +6,10 @@ A week-by-week record of training with **[S-Bike Training Hub](https://github.co
 
 ## Latest updates
 
+**[Week 5: Building a World That Holds Together](Week-5)** · October 26, 2026
+
+Absolute Adrenaline's world generator holds up on 30 random courses, the landscape comes alive, the race gets laps and a clock the Hub owns, and engine sounds begin. Then easy runs every other day, until a sore knee sends me back to the pool.
+
 **[Designing something fun](Designing-something-fun)** · October 17, 2026
 
 Six showroom cars, a descending funnel, and an early course builder. A work-in-progress look at a car racing experience for the Hub. Would you want these in your cycle simulator?
@@ -33,6 +37,8 @@ The earlier account of planning with load, recording how the work felt, and lear
 | **[1](Week-1)** | Sep 21–27, 2026 | **From zero:** 8½ hours, 14 sessions, no rest day, and a body that said so. |
 | **[2](Week-2)** | Sep 28–Oct 4, 2026 · through Oct 3 | **Learning to trust the plan:** feeling capable of more, recording deviations, and reviewing the recovery workload. |
 | **[3](Week-3)** | Oct 5–11, 2026 | **More volume, then a cold:** 6 hours, two runs back, calves and feet carrying most of the load, and two days off sick. |
+| 4 | Oct 12–18, 2026 | Out sick. |
+| **[5](Week-5)** | Oct 19–25, 2026 | **Building a world that holds together:** 3 h 11 min across 6 sessions, a game world that holds up, and a sore knee. |
 
 ## Where we're headed
 
